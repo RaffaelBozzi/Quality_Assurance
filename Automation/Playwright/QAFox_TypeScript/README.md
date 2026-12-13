@@ -19,13 +19,20 @@ Initializing project in '.'
 √ Install Playwright browsers (can be done manually via 'npx playwright install')? (Y/n) · true
 ```
 
-## Rodando o primeiro teste apenas para o chrome e desabilitando o headless mode
+### Rodando o primeiro teste apenas para o chrome e desabilitando o headless mode
 ```
 npx playwright test --project=chromium --headed
 ```
 
-## Exibir relatório com resultados
+### Exibir relatório com resultados
 ```
 npx playwright show-report
 ```
-
+## Extensões 
+### VS Code
+- Playwright Test for VSCode
+    - permite gerenciamento dos testes e fácil seleção das opções de configuração
+    - pick locator -> gera código pela navegação e ajuda na criação de locators
+### Browser
+- SelectorsHub
+    - gera diversos selectors diferentes para selecionar um deteminado elemento com o código em playwright incluso 
